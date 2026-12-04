@@ -1,0 +1,388 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f4">
+  <meta name="description" content="Acompáñanos a celebrar la llegada de Annya Sophia en su Baby Shower.">
+  <title>Baby Shower · Annya Sophia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span aria-hidden="true">♡</span>
+      Una celebración llena de amor
+    </div>
+  </header>
+
+  <main>
+
+    <!-- BIENVENIDA -->
+    <section class="panel hero" id="inicio" aria-labelledby="baby-name">
+
+      <div class="eyebrow">Celebración especial</div>
+
+      <p class="intro">
+        ¡Nuestro pequeño amor está por llegar, acompáñanos a darle la bienvenida!
+      </p>
+
+      <div class="portrait-wrap">
+        <img
+          class="portrait"
+          src="css/Coneja rosa.gif"
+          alt="Conejita animada"
+          loading="eager"
+          fetchpriority="high">
+      </div>
+
+      <h1 id="baby-name">Annya Sophia</h1>
+
+      <p class="surname">Elizondo Vargas</p>
+
+      <div class="ornament" aria-hidden="true"></div>
+
+      <p class="event-label">
+        Baby Shower en honor a su dulce llegada
+      </p>
+
+      <div class="date-pill">
+        <span aria-hidden="true">♡</span>
+        SÁBADO, 27 DE FEBRERO DE 2027
+      </div>
+
+    </section>
+
+
+    <!-- CUENTA REGRESIVA -->
+    <section class="panel" aria-label="Cuenta regresiva para el evento">
+
+      <div class="countdown-title" id="countdown-heading">
+        Faltan tan solo
+      </div>
+
+      <div
+        class="countdown"
+        id="countdown"
+        role="timer"
+        aria-live="off"
+        aria-labelledby="countdown-heading">
+
+        <div class="time-box">
+          <span class="time-value" id="days">00</span>
+          <span class="time-label">Días</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-value" id="hours">00</span>
+          <span class="time-label">Horas</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-value" id="minutes">00</span>
+          <span class="time-label">Minutos</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-value" id="seconds">00</span>
+          <span class="time-label">Segundos</span>
+        </div>
+
+      </div>
+
+      <p id="countdown-message" class="sr-only">
+        Cuenta regresiva para el Baby Shower.
+      </p>
+
+    </section>
+
+
+    <!-- HORARIOS -->
+    <section class="panel" id="horario" aria-labelledby="schedule-title">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">Itinerario del día</div>
+          <h2 id="schedule-title">Horarios y programa</h2>
+        </div>
+
+        <div class="section-icon" aria-hidden="true">◷</div>
+
+      </div>
+
+      <div class="event-list">
+
+        <!-- RECEPCIÓN -->
+        <article class="event-item">
+
+          <div class="event-item-icon" aria-hidden="true">✿</div>
+
+          <div>
+            <div>
+              <span class="event-time">2:00 PM</span>
+            </div>
+
+            <h3>Recepción</h3>
+
+            <p>
+              Recepción de invitados, mesa de bienvenida.
+            </p>
+          </div>
+
+        </article>
+
+
+        <!-- COMIDA -->
+        <article class="event-item">
+
+          <div class="event-item-icon" aria-hidden="true">✿</div>
+
+          <div>
+            <div>
+              <span class="event-time">3:30 PM</span>
+            </div>
+
+            <h3>Comida</h3>
+
+            <p>
+              ¡Que no falte algo rico para celebrar!
+            </p>
+          </div>
+
+        </article>
+
+
+        <!-- JUEGOS -->
+        <article class="event-item">
+
+          <div class="event-item-icon" aria-hidden="true">♡</div>
+
+          <div>
+            <div>
+              <span class="event-time">6:00 PM</span>
+            </div>
+
+            <h3>Juegos</h3>
+
+            <p>
+              ¡Prepárense para jugar, reír y demostrar quién sabe más de bebés!
+            </p>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- UBICACIÓN -->
+    <section class="panel" id="ubicacion" aria-labelledby="venue-title">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">Lugar de reunión</div>
+
+          <h2 id="venue-title" class="venue-name">
+            Enquadro Atizapan - Residencial
+          </h2>
+
+          <p class="address">
+            Av Pdte Adolfo López Mateos 45B, Lomas de Atizapan,
+            52977 Cdad. López Mateos, Méx.
+          </p>
+        </div>
+
+        <div class="section-icon" aria-hidden="true">⌖</div>
+
+      </div>
+
+
+      <div class="venue-note">
+        🚗 Estacionamiento privado disponible
+      </div>
+
+
+      <!-- MAPA PERSONALIZADO GOOGLE MY MAPS -->
+      <div class="map-container">
+
+        <iframe
+          src="https://www.google.com/maps/d/embed?mid=1RZ39uUkp8xjwm3SjC85BCweXnQNTheQ&hl=es-419&ehbc=2E312F"
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="Mapa personalizado para llegar al Baby Shower de Annya Sophia">
+        </iframe>
+
+      </div>
+
+
+      <!-- BOTONES DE NAVEGACIÓN -->
+      <div class="actions">
+
+        <!-- GOOGLE MAPS: NAVEGACIÓN AL SALÓN -->
+        <a
+          class="button button-secondary"
+          href="https://www.google.com/maps/dir/?api=1&destination=Enquadro%20Atizapan%20-%20Residencial%2C%20Av%20Pdte%20Adolfo%20Lopez%20Mateos%2045B%2C%20Lomas%20de%20Atizapan%2C%2052977%20Ciudad%20Lopez%20Mateos%2C%20Mexico&travelmode=driving"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          <span aria-hidden="true">↗</span>
+          Abrir ruta en Google Maps
+
+        </a>
+
+
+       
+
+      </div>
+
+    </section>
+
+
+    <!-- CONFIRMACIÓN DE ASISTENCIA -->
+    <section class="panel rsvp" id="confirmacion" aria-labelledby="rsvp-title">
+
+      <div class="heart" aria-hidden="true">♥</div>
+
+      <h2 id="rsvp-title">
+        ¿Nos acompañas a festejar?
+      </h2>
+
+      <p>
+        RECUERDA QUE TIENES HASTA EL 6 DE FEBRERO PARA CONFIRMAR TU ASISTENCIA.
+        
+      </p>
+
+
+      <form class="rsvp-form" id="rsvp-form">
+
+        <!-- NOMBRE DE LA FAMILIA -->
+        <div class="form-field">
+
+          <label for="family-name">
+            Nombre de la familia
+          </label>
+
+          <input
+            type="text"
+            id="family-name"
+            name="familyName"
+            placeholder="Ej. Familia García"
+            maxlength="80"
+            autocomplete="family-name"
+            required>
+
+        </div>
+
+
+        <!-- NÚMERO DE INVITADOS -->
+        <div class="form-field">
+
+          <label for="guest-count">
+            Número de personas
+          </label>
+
+          <select
+            id="guest-count"
+            name="guestCount"
+            required>
+
+            <option value="" disabled selected>
+              Selecciona cuántas personas asistirán
+            </option>
+
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">+4 personas</option>
+
+          </select>
+
+        </div>
+
+
+        <p class="form-help">
+          Si deseas asistir con más de 4 personas, por favor, consúltalo previamente con nosotros.
+        </p>
+
+
+        <button class="button button-primary" type="submit">
+
+          <span aria-hidden="true">☏</span>
+          Confirmar asistencia por WhatsApp
+
+        </button>
+
+      </form>
+
+
+     
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <p class="footer">
+      Un pequeño milagro, una inmensa felicidad. ♡
+    </p>
+
+  </main>
+
+
+  <!-- MENÚ INFERIOR -->
+  <nav class="bottom-nav" aria-label="Navegación de la invitación">
+
+    <a href="#inicio" aria-current="location">
+      <span aria-hidden="true">♡</span>
+      <span>Invitación</span>
+    </a>
+
+    <a href="#horario">
+      <span aria-hidden="true">◷</span>
+      <span>Horario</span>
+    </a>
+
+    <a href="#ubicacion">
+      <span aria-hidden="true">⌖</span>
+      <span>Ubicación</span>
+    </a>
+
+    <a href="#confirmacion">
+      <span aria-hidden="true">✓</span>
+      <span>Confirmar</span>
+    </a>
+
+  </nav>
+  
+
+
+
+<audio id="musicaFondo" loop preload="auto">
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="botonMusica" class="music-button" aria-label="Reproducir música">
+  <svg id="iconoMusica" viewBox="0 0 24 24">
+    <path d="M8 5v14l11-7z"/>
+  </svg>
+</button>
+
+
+
+</body>
+</html>
